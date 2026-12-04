@@ -2,11 +2,12 @@
 
 Public site: https://mars-arx.github.io/
 
-A static HTML/CSS reference site for m.A.R.S., Barrier Wall, and Barrier-Maze. No package installation or build step is required. GitHub Pages publishes the main branch from the repository root; .nojekyll disables Jekyll processing.
+A static HTML/CSS reference site for m.A.R.S., Holonic Design, Barrier Wall, and Barrier-Maze. No package installation or build step is required. GitHub Pages publishes the main branch from the repository root; .nojekyll disables Jekyll processing.
 
 ## Pages and discovery
 
 - / — m.A.R.S. framework introduction and research overview.
+- /holonic-design/ — research foundation, linked research guide, and source status.
 - /barrier-wall/ — public architecture and qualification boundaries.
 - /barrier-maze/ — the exact published definition.
 - /sitemap/ — human-readable directory.
@@ -35,4 +36,8 @@ Apache-2.0 for site code; CC0-1.0 for prose and original graphics. See LICENSE_S
 
 ## Second design pass
 
-The home page leads with the m.A.R.S. name and full expansion. Existing implementation-standing information appears directly after the introduction. Barrier Wall has an on-page contents menu and earlier qualification information; project pages include breadcrumbs and prominent source links. Navigation targets have a minimum 44px height. The Barrier-Maze definition and four canonical sitemap URLs are preserved.
+The home page leads with the m.A.R.S. name and full expansion. Existing implementation-standing information appears directly after the introduction. Barrier Wall has an on-page contents menu and earlier qualification information; project pages include breadcrumbs and prominent source links. Navigation targets have a minimum 44px height. The Barrier-Maze definition and the original four canonical sitemap URLs are preserved.
+
+## Holonic Design addition
+
+The site includes /holonic-design/, shared navigation, a home-page research entry, and a fifth sitemap URL. The original site summary is based on https://github.com/mars-arx/holonic-design/blob/c6c6b4180db1ac54995ed18ba974c7715c4288eb/README.md. Linked research materials retain their own licensing and qualification status. No source-repository license is selected by this site addition.
