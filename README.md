@@ -32,3 +32,7 @@ Run `python -m http.server 8765 --bind 127.0.0.1` from this directory, then open
 ## Licenses
 
 Apache-2.0 for site code; CC0-1.0 for prose and original graphics. See LICENSE_SELECTION.md for coverage.
+
+## Second design pass
+
+The home page leads with the m.A.R.S. name and full expansion. Existing implementation-standing information appears directly after the introduction. Barrier Wall has an on-page contents menu and earlier qualification information; project pages include breadcrumbs and prominent source links. Navigation targets have a minimum 44px height. The Barrier-Maze definition and four canonical sitemap URLs are preserved.
